@@ -1,5 +1,3 @@
-# Home.md
-
 # Keunhyoung Park
 
 Ph.D. student in Civil Engineering at Georgia Institute of Technology.
