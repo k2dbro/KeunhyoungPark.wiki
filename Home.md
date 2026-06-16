@@ -47,18 +47,6 @@ My research interests include structural health monitoring, damage detection, ma
 
 ---
 
-## Keunhyoung Park
-
-* [[Home](https://chatgpt.com/c/Home)](Home)
-* [[Research](https://chatgpt.com/c/Research)](Research)
-* [[Publications](https://chatgpt.com/c/Publications)](Publications)
-* [[Projects](https://chatgpt.com/c/Projects)](Projects)
-* [[Teaching](https://chatgpt.com/c/Teaching)](Teaching)
-* [[CV](https://chatgpt.com/c/CV)](CV)
-* [[Useful Links](https://chatgpt.com/c/Useful-Links)](Useful-Links)
-
----
-
 Last updated: 2026
 
 This wiki is maintained as a public academic information space.
