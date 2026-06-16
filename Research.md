@@ -1,11 +1,11 @@
+# Research
+
 ## Current Research Focus
 
 * Damage detection and localization for structural health monitoring
 * Artificial neural network-based abnormal response detection
 * Interval-based modeling of undamaged structural responses
 * 3D printed concrete structures and additive manufacturing of concrete
-
-# Research
 
 ## Structural Health Monitoring
 
