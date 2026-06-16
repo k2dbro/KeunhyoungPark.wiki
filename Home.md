@@ -13,7 +13,7 @@ My research interests include structural health monitoring, damage detection, ma
 
 ## Main Pages
 
-* [[Research](https://chatgpt.com/c/Research)](Research)
+* [[Research](https://github.com/k2dbro/KeunhyoungPark/wiki/Research)](Research)
 * [[Publications](https://chatgpt.com/c/Publications)](Publications)
 * [[Projects](https://chatgpt.com/c/Projects)](Projects)
 * [[Teaching](https://chatgpt.com/c/Teaching)](Teaching)
