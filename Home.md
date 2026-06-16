@@ -22,8 +22,6 @@ My research interests include structural health monitoring, damage detection, ma
 
 ---
 
-# Research.md
-
 # Research
 
 ## Structural Health Monitoring
@@ -39,8 +37,6 @@ The research develops an interval-based framework that learns the expected range
 Previous research experience includes structural studies of 3D printed concrete elements, printable cementitious materials, and additive manufacturing systems for large-scale construction.
 
 ---
-
-# Publications.md
 
 # Publications
 
@@ -58,8 +54,6 @@ Previous research experience includes structural studies of 3D printed concrete 
 
 ---
 
-# Projects.md
-
 # Projects
 
 ## Damage Detection for Structural Health Monitoring
@@ -76,8 +70,6 @@ Genetic algorithm-based optimization for seismic retrofit design using distribut
 
 ---
 
-# Teaching.md
-
 # Teaching Experience
 
 * Grader, CEE 6510 Structural Dynamics, Georgia Institute of Technology, Fall 2021
@@ -85,8 +77,6 @@ Genetic algorithm-based optimization for seismic retrofit design using distribut
 * Teaching Assistant, Structural Analysis, Yonsei University, Apr 2012 – Dec 2013
 
 ---
-
-# CV.md
 
 # Curriculum Vitae
 
@@ -102,8 +92,6 @@ A PDF version of my CV is available here:
 * Structural analysis tools: OpenSees, Autodesk Nastran, ABAQUS
 
 ---
-
-# Useful-Links.md
 
 # Useful Links
 
@@ -123,8 +111,6 @@ A PDF version of my CV is available here:
 
 ---
 
-# _Sidebar.md
-
 ## Keunhyoung Park
 
 * [[Home](https://chatgpt.com/c/Home)](Home)
@@ -136,8 +122,6 @@ A PDF version of my CV is available here:
 * [[Useful Links](https://chatgpt.com/c/Useful-Links)](Useful-Links)
 
 ---
-
-# _Footer.md
 
 Last updated: 2026
 
