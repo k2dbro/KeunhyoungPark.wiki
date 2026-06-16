@@ -14,11 +14,11 @@ My research interests include structural health monitoring, damage detection, ma
 ## Main Pages
 
 * [[Research](https://github.com/k2dbro/KeunhyoungPark/wiki/Research)](Research)
-* [[Publications](https://chatgpt.com/c/Publications)](Publications)
-* [[Projects](https://chatgpt.com/c/Projects)](Projects)
-* [[Teaching](https://chatgpt.com/c/Teaching)](Teaching)
-* [[CV](https://chatgpt.com/c/CV)](CV)
-* [[Useful Links](https://chatgpt.com/c/Useful-Links)](Useful-Links)
+* [[Publications](https://github.com/k2dbro/KeunhyoungPark/wiki/Publications)](Publications)
+* [[Projects](https://github.com/k2dbro/KeunhyoungPark/wiki/Projects)](Projects)
+* [[Teaching](hhttps://github.com/k2dbro/KeunhyoungPark/wiki/Teaching)](Teaching)
+* [[CV](https://github.com/k2dbro/KeunhyoungPark/wiki/Curriculum-Vitae)](CV)
+* [[Useful Links](https://github.com/k2dbro/KeunhyoungPark/wiki/Useful%E2%80%90Links)](Useful-Links)
 
 ## Summary
 
@@ -38,12 +38,7 @@ My research interests include structural health monitoring, damage detection, ma
 * LinkedIn:
 * GitHub:
 
-## Research Resources
 
-* Structural Health Monitoring
-* Machine Learning for Civil Engineering
-* Additive Manufacturing of Concrete
-* Finite Element Analysis
 
 ---
 
