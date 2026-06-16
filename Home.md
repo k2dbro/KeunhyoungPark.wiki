@@ -16,7 +16,7 @@ My research interests include structural health monitoring, damage detection, ma
 * [[Research](https://github.com/k2dbro/KeunhyoungPark/wiki/Research)](Research)
 * [[Publications](https://github.com/k2dbro/KeunhyoungPark/wiki/Publications)](Publications)
 * [[Projects](https://github.com/k2dbro/KeunhyoungPark/wiki/Projects)](Projects)
-* [[Teaching](hhttps://github.com/k2dbro/KeunhyoungPark/wiki/Teaching)](Teaching)
+* [[Teaching](https://github.com/k2dbro/KeunhyoungPark/wiki/Teaching)](Teaching)
 * [[CV](https://github.com/k2dbro/KeunhyoungPark/wiki/Curriculum-Vitae)](CV)
 * [[Useful Links](https://github.com/k2dbro/KeunhyoungPark/wiki/Useful%E2%80%90Links)](Useful-Links)
 
@@ -29,15 +29,12 @@ My research interests include structural health monitoring, damage detection, ma
 
 ---
 
-# Useful Links
+# Academic Profiles
 
-## Academic Profiles
-
-* Google Scholar:
-* ORCID:
-* LinkedIn:
-* GitHub:
-
+* Google Scholar: https://scholar.google.com/citations?user=U4kvoQMAAAAJ&hl=en
+* ORCID: https://orcid.org/0000-0002-1913-7715
+* LinkedIn: www.linkedin.com/in/keunhyoung-park-ab4b7787
+* GitHub: https://github.com/k2dbro/KeunhyoungPark
 
 
 ---
