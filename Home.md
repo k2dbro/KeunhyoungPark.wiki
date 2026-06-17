@@ -27,18 +27,9 @@ My research interests include structural health monitoring, damage detection, ma
 * Programming: MATLAB, Python
 * Structural analysis tools: OpenSees, Autodesk Nastran, ABAQUS
 
----
-
-# Academic Profiles
+## Academic Profiles
 
 * Google Scholar: https://scholar.google.com/citations?user=U4kvoQMAAAAJ&hl=en
 * ORCID: https://orcid.org/0000-0002-1913-7715
 * LinkedIn: www.linkedin.com/in/keunhyoung-park-ab4b7787
 * GitHub: https://github.com/k2dbro/KeunhyoungPark
-
-
----
-
-Last updated: 2026
-
-This wiki is maintained as a public academic information space.
