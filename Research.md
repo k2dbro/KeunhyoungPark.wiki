@@ -34,6 +34,6 @@ My earlier research includes computational approaches for structural analysis, s
 
 As a side project, I am developing simple structural analysis and design support tools for research use. The goal is to provide flexible, transparent, and reliable calculation workflows that can support structural analysis, verification, and preliminary design studies.
 
-## Related [Publications](https://chatgpt.com/c/Publications)
+## Related Publications
 
 Selected publications related to these research areas are listed on the [Publications](Publications) page.
