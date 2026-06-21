@@ -1,3 +1,13 @@
+# Teaching Philosophy
+
+Teaching is an important part of my own development as well as a way to help students become better researchers and engineers. My teaching philosophy is shaped by reflection on my own learning experiences. I strive to design courses that resemble the classes I wish I had taken as a freshman: clear, engaging, supportive, and connected to real engineering practice.
+
+# Courses (Designing)
+
+## Introduction to Structural Engineering
+* Introducing what is structural engineering in the beginner perspective.
+* Aiming to guide whether structural engineering fits the student's interests.
+
 # Teaching Experience
 
 * Grader, CEE 6510 Structural Dynamics, Georgia Institute of Technology, Fall 2021
