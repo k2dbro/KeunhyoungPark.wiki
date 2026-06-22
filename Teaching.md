@@ -8,6 +8,10 @@ Teaching is an important part of my own development as well as a way to help stu
 * Introducing what is structural engineering in the beginner perspective.
 * Aiming to guide whether structural engineering fits the student's interests.
 
+## Introduction to Finite Element Modeling 
+* Fundamental knowledge of FEM.
+* Theory and practical application through project tasks.
+
 # Teaching Experience
 
 * Grader, CEE 6510 Structural Dynamics, Georgia Institute of Technology, Fall 2021
