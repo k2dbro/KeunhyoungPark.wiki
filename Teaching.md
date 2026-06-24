@@ -2,15 +2,27 @@
 
 Teaching is an important part of my own development as well as a way to help students become better researchers and engineers. My teaching philosophy is shaped by reflection on my own learning experiences. I strive to design courses that resemble the classes I wish I had taken as a freshman: clear, engaging, supportive, and connected to real engineering practice.
 
-# Courses (Designing)
+# Courses (Developing)
 
-## Introduction to Structural Engineering
+## General Topic
+
+### Introduction to Structural Engineering
 * Introducing what is structural engineering in the beginner perspective.
-* Aiming to guide whether structural engineering fits the student's interests.
+* Guiding the areas and topics of structural engineering.
+* Understanding the role of structural engineering in real world.
+* Knowing the possibility of structural engineering: engineer, researcher, or anything else.
 
-## Introduction to Finite Element Modeling 
+## Computation Track
+
+### Introduction to Finite Element Modeling 
 * Fundamental knowledge of FEM.
 * Theory and practical application through project tasks.
+
+## Core Fundamental Track
+
+### Reinforced Concrete Design
+* Understanding mechanical properties of concrete for analysis and design of RC.
+* Understanding Code-based design via example problems.
 
 # Teaching Experience
 
