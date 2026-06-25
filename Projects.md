@@ -20,4 +20,4 @@ Development of flexible and reliable structural analysis tool for general resear
 
 ## Landscape Search and Analysis
 
-Development of environment analysis tool for foundation design, wind load, flooding load analysis, and any other scenario need to be considered. Geography data based approach may allow to comprehensive and precise consideration for site analysis and design.
+Development of environment analysis tool for foundation design, wind load, flooding load analysis, and any other scenario need to be considered. Geography data based approach may allow comprehensive and precise consideration for site analysis and design.
