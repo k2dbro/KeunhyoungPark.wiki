@@ -2,9 +2,9 @@
 
 ## Damage Detection for Structural Health Monitoring
 
-Development of an artificial neural network-based framework for detecting abnormal structural responses using undamaged structural response data.
+Development of an ANN-based framework for detecting abnormal structural responses using undamaged structural response data.
 
-## 3D Printed Concrete Structural Components
+## Structural Analysis and Design of 3D Printed Concrete
 
 Structural investigation of printed concrete elements, including mechanical testing, finite element modeling, and evaluation of structural performance.
 
@@ -12,8 +12,6 @@ Structural investigation of printed concrete elements, including mechanical test
 
 Genetic algorithm-based optimization for seismic retrofit design using distributed computation and multi-core PC clusters.
 
----
+## [Side] Structural Analysis and Design tool for General Research Use
 
-Last updated: 2026
-
-This wiki is maintained as a public academic information space.
+Development of flexible and reliable structural analysis tool for general research uses including optimization, 3DCP project, SHM, and forensics.
