@@ -1,4 +1,4 @@
-# Projects
+# Research Projects
 
 ## Damage Detection for Structural Health Monitoring
 
@@ -12,6 +12,8 @@ Structural investigation of printed concrete elements, including mechanical test
 
 Genetic algorithm-based optimization for seismic retrofit design using distributed computation and multi-core PC clusters.
 
-## [Side] Structural Analysis and Design tool for General Research Use
+# Side Project
+
+## Structural Analysis and Design tool for General Research Use
 
 Development of flexible and reliable structural analysis tool for general research uses including optimization, 3DCP project, SHM, and forensics.
